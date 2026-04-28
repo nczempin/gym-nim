@@ -15,4 +15,4 @@ sphinx-rtd-theme>=1.0.0
 
 # Development
 ipython>=8.0.0
-pre-commit>=2.20.0
+pre-commit>=4.3.0
